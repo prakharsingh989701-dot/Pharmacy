@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /compliance-guide
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://ais-pre-u3u3ghuucfl46x3oldig75-291142378396.asia-northeast1.run.app/sitemap.xml

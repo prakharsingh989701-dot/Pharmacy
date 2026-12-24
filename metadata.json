@@ -1,0 +1,6 @@
+{
+  "name": "Arogya Kendra Pharmacy",
+  "description": "Public pharmacy disclosure portal displaying drug licences, registered pharmacist details, weekly updated medicine stock with PTR/PTC prices, and a print-ready counter QR poster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
